@@ -1,0 +1,3 @@
+﻿guest_id,name,first_name,last_name,email,phone_number,created_at,approval_status,checked_in_at,utm_source,qr_code_url,amount,amount_tax,amount_discount,currency,coupon_code,eth_address,solana_address,survey_response_rating,survey_response_feedback,ticket_type_id,ticket_name
+gst-123456,John Doe,John,Doe,johndoe@gmail.com,,2026-06-29T08:44:14.641Z,declined,,ig,https://luma.com/check-in/evt-o6Aa9nedAQG0HBy?pk=g-fntlT1b3dRKXbss,,,,,,,,,,,
+gst-234567,Paul,Paul,,paulPaul820@gmail.com,,2026-06-25T10:34:23.412Z,approved,,,https://luma.com/check-in/evt-o6Aa9nedAQG0HBy?pk=yJykM7cD3xY0dNY,$0.00,$0.00,$0.00,usd,,,,,,ttype-jMRg4VzeknAhVko,Standard

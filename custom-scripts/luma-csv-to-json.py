@@ -1,3 +1,4 @@
+import argparse
 import csv
 def get_csv_data(file_path):
     data = []
@@ -7,7 +8,11 @@ def get_csv_data(file_path):
             data.append(row)
     return data
 
-list_data = get_csv_data('luma-test.csv')
+parser = argparse.ArgumentParser(prog='insert-luma')
+parser.add_argument('-f', '--file', required=True)
+args = parser.parse_args()
+
+list_data = get_csv_data(args.file)
 
 print(list_data)
 

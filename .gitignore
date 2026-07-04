@@ -1,2 +1,4 @@
 .venv/
 .env
+custom-scripts/luma-parser/token.json
+custom-scripts/luma-parser/credentials.json

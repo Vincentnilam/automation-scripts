@@ -46,8 +46,21 @@ def main():
     document = service.documents().get(documentId=DOCUMENT_ID).execute()
 
     print(f"The title of the document is: {document.get('title')}")
-    print(json.dumps(document['body'], indent=2))
+    # print(json.dumps(document['body'], indent=2))
     # print(f"the body: {document['body']}" )
+    for item in document["body"]["content"]:
+      paragraph = item.get("paragraph")
+      
+      if not paragraph:
+        continue
+      
+      for element in paragraph.get("elements", []):
+        text_run = element.get("textRun")
+
+        if not text_run:
+            continue
+
+        print(text_run.get("content", ""), end="")
     
     
   except HttpError as err:
